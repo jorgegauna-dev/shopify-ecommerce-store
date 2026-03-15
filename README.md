@@ -1,12 +1,17 @@
 # Shopify E-commerce Store
 
-Demo e-commerce store created using Shopify.
+Demo online store built with Shopify to showcase basic e-commerce functionality.
 
-Features:
+## Platform
+Shopify
+
+## Features
 - Product catalog
 - Product pages
+- Shopping cart
 - Responsive design
-- Modern store layout
 
-Live Demo:
-https://modern-demo-store.myshopify.com
+## Live Demo
+https://modern-demo-store.myshopify.com/
+
+Password: demo123
